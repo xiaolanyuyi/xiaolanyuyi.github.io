@@ -17,6 +17,19 @@ pnpm.cmd new-post my-note
 pnpm.cmd build
 ```
 
+### 文章 Frontmatter 模板
+
+```yaml
+---
+title: 文章标题
+published: 2026-12-24   # 必填，注意不是 date
+category: Unreal Engine # 单数字符串，注意不是 categories
+tags: [UE5, C++]
+description: 文章摘要
+draft: false
+---
+```
+
 ## 目录说明
 
 - `src/content/posts/`：博客文章（Markdown）

@@ -1,8 +1,7 @@
 ---
 title: UDataAsset与UPrimaryDataAsset
-date: 2026-12-24
-categories:
-  - Unreal Engine
+published: 2026-12-24
+category: Unreal Engine
 tags:
   - UE5
   - C++
