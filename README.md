@@ -32,4 +32,4 @@ pnpm.cmd build
 ## 许可协议
 
 - 博客模板代码源自 [Fuwari](https://github.com/saicaca/fuwari)，保留其原有的 [MIT License](./LICENSE)（`Copyright (c) 2024 saicaca`）。
-- 本人新增的代码、配置与原创内容版权归 **小岚yuyi** 所有，采用非商用许可（**MITNC**，详见 [LICENSE](./LICENSE) 附加条款）；博客文章底部同时标注 **CC BY-NC-SA 4.0**。
+- 本人新增的代码、配置与原创内容版权归 **小岚yuyi** 所有，采用 [MIT + NO CLAUDE License (MITNC-1.0)](https://github.com/the-shop/mitnc)（详见 [LICENSE](./LICENSE) 附加条款）；博客文章底部同时标注 **CC BY-NC-SA 4.0**。
