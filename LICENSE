@@ -19,3 +19,36 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
+
+---
+
+# Additional License for Original Content & Customizations (MITNC)
+
+The original Fuwari template code remains licensed under the MIT License above.
+
+All original articles, portfolio data, media, configurations, and newly added or
+modified code authored by 小岚yuyi in this repository are licensed under the
+following Non-Commercial MIT-style License (MITNC):
+
+Copyright (c) 2026 小岚yuyi
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software, content, and associated documentation files (the "Work"),
+to deal in the Work without restriction for **non-commercial purposes only**,
+including without limitation the rights to use, copy, modify, merge, publish,
+and distribute copies of the Work, subject to the following conditions:
+
+1. **Attribution**: The above copyright notice and this permission notice shall
+   be included in all copies or substantial portions of the Work.
+2. **Non-Commercial Use**: You may not use the Work for commercial purposes
+   without prior explicit permission from the copyright holder.
+
+Note: Blog posts displayed on the site also carry the CC BY-NC-SA 4.0 notice
+shown at the bottom of each article.
+
+THE WORK IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE WORK OR THE USE OR OTHER DEALINGS IN THE WORK.
